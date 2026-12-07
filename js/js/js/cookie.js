@@ -1,6 +1,11 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const banner = document.querySelector("#cookieBanner, .cookie-banner");
-  const accept = document.querySelector("#cookieAccept, .cookie-accept");
+  const banner = document.querySelector(
+    "#cookieBanner, .cookie-banner"
+  );
+
+  const accept = document.querySelector(
+    "#cookieAccept, .cookie-accept"
+  );
 
   if (!banner || !accept) return;
 
